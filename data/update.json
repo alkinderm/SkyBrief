@@ -1,12 +1,12 @@
 {
   "project": "SkyBrief",
-  "generated_at": "2026-11-30T23:35:08Z",
+  "generated_at": "2026-12-02T08:09:49Z",
   "items": [
     {
-      "title": "A Discussion on the Chemical Origins of Life as We Don't Know It",
-      "summary": "arXiv:2611.35030v1 Announce Type: new Abstract: The origin and nature of life beyond Earth remains one of the grandest open questions in science. While much research on this problem focuses on finding life as we know it - carbon-based, water-dependent, operating within a relative…",
-      "published_at": "2026-11-30T05:00:00Z",
-      "url": "https://arxiv.org/abs/2611.35030",
+      "title": "Superposition Naturally Generates Heliospheric Pickup Ion Velocity Distributions",
+      "summary": "arXiv:2612.00033v1 Announce Type: new Abstract: This study introduces and examines a critical early stage in the evolution of pickup ions (PUIs): the superposition of newly formed ring distributions arising from natural fluctuations in the local magnetic field. Traditional descri…",
+      "published_at": "2026-12-02T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.00033",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -18,10 +18,10 @@
       }
     },
     {
-      "title": "Collision frequency among non maneuverable objects",
-      "summary": "arXiv:2611.35037v1 Announce Type: new Abstract: We compute the collision frequency among non maneuverable objects in May 2016, May 2021 and May 2026. The inputs for the computation of this frequency are the orbital parameters and sizes of the said objects. The computed frequencie…",
-      "published_at": "2026-11-30T05:00:00Z",
-      "url": "https://arxiv.org/abs/2611.35037",
+      "title": "A Radial-Velocity Error in NOVAS Stellar Epoch Propagation",
+      "summary": "arXiv:2612.00035v1 Announce Type: new Abstract: Star catalogs such as Gaia list each star's position at a reference date and its motion; astronomical software uses them to compute positions at other dates. The widely used US Naval Observatory library NOVAS (C and Fortran 3.1) and…",
+      "published_at": "2026-12-02T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.00035",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -33,10 +33,10 @@
       }
     },
     {
-      "title": "Spectro-Temporal-Polarimetric View of GRS 1739-278 during its 2025--2026 outburst: Insights from Multi-mission Results",
-      "summary": "arXiv:2611.35040v1 Announce Type: new Abstract: The Galactic transient X-ray binary GRS 1739-278 was monitored with Swift/XRT, NuSTAR, IXPE, and Insight-HXMT during its recent 2025-2026 outburst. We present a comprehensive spectro-temporal-polarimetric study using observations fr…",
-      "published_at": "2026-11-30T05:00:00Z",
-      "url": "https://arxiv.org/abs/2611.35040",
+      "title": "Observational evidence in MaNGA for galaxy dynamics tracing background cosmology",
+      "summary": "arXiv:2612.00076v1 Announce Type: new Abstract: Galaxy dynamics covers a broad range of accelerations, extending across and below the background de Sitter scale of acceleration $a_{dS}=cH$, where $c$ is the velocity of light and $H$ is the Hubble parameter of the background cosmo…",
+      "published_at": "2026-12-02T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.00076",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -48,10 +48,10 @@
       }
     },
     {
-      "title": "4MIDABLE-HR: Science motivation and overview of the 4MOST Milky Way disk and bulge high-resolution survey. Stellar physics, star-planet conn…",
-      "summary": "arXiv:2611.35043v1 Announce Type: new Abstract: This paper presents the motivation, basic observing strategy, and the main planned scientific projects of the fourth 4MOST consortium survey - the Milky Way Disk and Bulge High-Resolution survey (4MIDABLE-HR). The primary goal is to…",
-      "published_at": "2026-11-30T05:00:00Z",
-      "url": "https://arxiv.org/abs/2611.35043",
+      "title": "LensFusion: Joint Pixelated Reconstruction of Strong Lens Mass, Light and Sources with Diffusion Priors",
+      "summary": "arXiv:2612.00087v1 Announce Type: new Abstract: Joint reconstruction of source brightness, lens convergence and lens light from strong-lensing images at the per-pixel level is an ill-posed inverse problem due to non-linearity and degeneracies among the inferred fields. We present…",
+      "published_at": "2026-12-02T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.00087",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -63,10 +63,10 @@
       }
     },
     {
-      "title": "harv: Fast orbit sampling for binary stars, exoplanets, and compact object companions with radial velocities and Gaia epoch astrometry",
-      "summary": "arXiv:2611.35085v1 Announce Type: new Abstract: Population studies of stellar companions (binary stars, exoplanets, compact objects) often only use systems with well-constrained orbits. Inferring population statistics then requires modeling the detection efficiency of the orbit-f…",
-      "published_at": "2026-11-30T05:00:00Z",
-      "url": "https://arxiv.org/abs/2611.35085",
+      "title": "OpenWD: An open-source code for white dwarf atmospheres and model spectra",
+      "summary": "arXiv:2612.00134v1 Announce Type: new Abstract: White dwarf (WD) atmosphere models underpin essentially all observational study of WDs. Several codes for calculating WD atmospheres and synthetic spectra currently exist, but they are specialized to particular spectral types and, i…",
+      "published_at": "2026-12-02T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.00134",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -78,10 +78,10 @@
       }
     },
     {
-      "title": "Spectral modelling of IXPE HSP blazars: exploring one-zone and two-zone leptonic scenarios",
-      "summary": "arXiv:2611.35091v1 Announce Type: new Abstract: Physical properties of blazar jets can be inferred or constrained through spectral energy distribution (SED) modelling. However, different emission models often reproduce observed SEDs equally well while yielding different physical…",
-      "published_at": "2026-11-30T05:00:00Z",
-      "url": "https://arxiv.org/abs/2611.35091",
+      "title": "Discovery of an Atira Class Venus Co-orbital Asteroid: 2026 LO4",
+      "summary": "arXiv:2612.00135v1 Announce Type: new Abstract: Asteroid 2026 LO4 is the first known object that is co-orbital with Venus with a low to moderate eccentricity of 0.19, making it a rare Atira type asteroid that does not cross Earth's or Mercury's orbit. This is unlike the other kno…",
+      "published_at": "2026-12-02T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.00135",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -90,6 +90,20 @@
         "name": "arXiv astro-ph (recent)",
         "type": "rss",
         "url": "https://rss.arxiv.org/rss/astro-ph"
+      }
+    },
+    {
+      "title": "Organization Release: Exploring the Hidden Universe",
+      "summary": "<img align=\"left\" alt=\"Exploring the Hidden Universe\" border=\"0\" hspace=\"4\" src=\"https://storage.noirlab.edu/media/archives/images/newsmini/exploring-the-hidden-universe.jpg\" />The night sky holds far more than our eyes can see. Stars emerge inside clouds of dust, stellar explosi…",
+      "published_at": "2026-12-01T21:30:00Z",
+      "url": "http://noirlab.edu/public/news/noirlab2630/",
+      "tags": [
+        "noirlab"
+      ],
+      "source": {
+        "name": "NOIRLab News",
+        "type": "rss",
+        "url": "https://noirlab.edu/public/news/feed/"
       }
     },
     {
@@ -153,20 +167,6 @@
       "summary": "<img align=\"left\" alt=\"Seagull Nebula captured by NSF–DOE Vera C. Rubin Observatory ComCam\" border=\"0\" hspace=\"4\" src=\"https://storage.noirlab.edu/media/archives/images/newsmini/noirlab2625a.jpg\" />Two years ago this month, NSF–DOE Vera C. Rubin Observatory’s engineering test cam…",
       "published_at": "2026-10-22T16:00:00Z",
       "url": "http://noirlab.edu/public/news/noirlab2625/",
-      "tags": [
-        "noirlab"
-      ],
-      "source": {
-        "name": "NOIRLab News",
-        "type": "rss",
-        "url": "https://noirlab.edu/public/news/feed/"
-      }
-    },
-    {
-      "title": "Organization Release: NSF Kitt Peak National Observatory Welcomes Local Community to Tohono O’odham Nation Open Night",
-      "summary": "<img align=\"left\" alt=\"Elders dancing with staff during the 2026 Tohono O’odham Nation Open Night\" border=\"0\" hspace=\"4\" src=\"https://storage.noirlab.edu/media/archives/images/newsmini/noirlab2623a.jpg\" />More than 90 NSF NOIRLab volunteers welcomed visitors from the Tohono O’odh…",
-      "published_at": "2026-10-13T20:52:57Z",
-      "url": "http://noirlab.edu/public/news/noirlab2623/",
       "tags": [
         "noirlab"
       ],
