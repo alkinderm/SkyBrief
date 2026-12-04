@@ -1,12 +1,12 @@
 {
   "project": "SkyBrief",
-  "generated_at": "2026-12-03T12:48:01Z",
+  "generated_at": "2026-12-04T19:22:06Z",
   "items": [
     {
-      "title": "Search for fractionally charged particles with the IceCube Neutrino Observatory",
-      "summary": "arXiv:2612.02514v1 Announce Type: new Abstract: Free particles with a charge smaller than the elementary charge (fractionally charged particles) are predicted by numerous Beyond the Standard Model theories of physics, in particular by supersymmetric theories. We present a search…",
-      "published_at": "2026-12-03T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.02514",
+      "title": "Little Red Dots are merger-compacted galaxies with enveloped black holes",
+      "summary": "arXiv:2612.04417v1 Announce Type: new Abstract: The Little Red Dots (LRDs) discovered by JWST are about ten times smaller than galaxies of comparable stellar mass and redshift, and as we show, are too abundant to arise from the low-spin tail of the galaxy population. We propose t…",
+      "published_at": "2026-12-04T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.04417",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -18,10 +18,10 @@
       }
     },
     {
-      "title": "AION-1 Sensitivity and Score-Based Diffusion in Inverse Imaging",
-      "summary": "arXiv:2612.02518v1 Announce Type: new Abstract: A restored galaxy image may match its reference closely and still have lost a feature that astronomers care about. I look at this problem through two separate experiments. Track A applies a known Gaussian-blur and two-fold-decimatio…",
-      "published_at": "2026-12-03T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.02518",
+      "title": "J-PLUS: Time Capsules Buried in Neighboring Gardens - I. A Census of Globular Clusters in Nearby Late-Type Galaxies",
+      "summary": "arXiv:2612.04422v1 Announce Type: new Abstract: We present a systematic study of globular cluster (GC) systems in nearby late-type galaxies within 5 Mpc. Our sample comprises NGC 2403, NGC 4236, NGC 4244, NGC 4449, and the M81 Triplet, all part of the Javalambre Photometric Local…",
+      "published_at": "2026-12-04T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.04422",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -33,10 +33,10 @@
       }
     },
     {
-      "title": "Nonlinear energetics of hydrodynamic turbulence in Keplerian disks",
-      "summary": "arXiv:2612.02520v1 Announce Type: new Abstract: We investigate whether Keplerian shear can sustain already developed turbulence. None of our nonlinear closure runs at Keplerian shear shows a sustained balance between shear production and modeled dissipation. For the Garaud and Og…",
-      "published_at": "2026-12-03T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.02520",
+      "title": "J-Plus: Time Capsules Buried in Neighboring Gardens - II. The Stellar Populations of Globular Clusters in Nearby Late-Type Galaxies",
+      "summary": "arXiv:2612.04423v1 Announce Type: new Abstract: Globular Clusters (GCs) are fossil records of the early stages of galaxy formation, preserving information on assembly, chemical enrichment, and accretion events. We investigate the stellar populations of GC candidates in the nearby…",
+      "published_at": "2026-12-04T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.04423",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -48,10 +48,10 @@
       }
     },
     {
-      "title": "Spectroscopic Error-Budget Model for the Habitable Worlds Observatory",
-      "summary": "arXiv:2612.02525v1 Announce Type: new Abstract: Reflected-light spectroscopy of Earth analogs with the Habitable Worlds Observatory (HWO) must recover spectral structure at planet-star flux ratios of order $10^{-10}$. We present an analytic error budget that connects observatory…",
-      "published_at": "2026-12-03T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.02525",
+      "title": "LensAudit: Auditing Scientific AI Agents for Confidently Wrong Answers",
+      "summary": "arXiv:2612.04426v1 Announce Type: new Abstract: AI agents are beginning to carry out scientific analyses end to end, and they are mostly evaluated by whether their output fits the data. In an inverse problem with degenerate parameters this is not enough: a fit can be perfect whil…",
+      "published_at": "2026-12-04T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.04426",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -63,10 +63,10 @@
       }
     },
     {
-      "title": "Matching Anisotropic Strange Quark Stars properties with observational Constraints: Implications for Massive Pulsars and Secondary Component…",
-      "summary": "arXiv:2612.02558v1 Announce Type: new Abstract: The secondary components of gravitational wave (GW) mergers, such as GW190814 and GW200210, fall within the lower mass gap, challenging current models of compact object structures. In this work, we investigate whether these high-mas…",
-      "published_at": "2026-12-03T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.02558",
+      "title": "Synthetic Training Sets No Easier Than the Survey: Difficulty-Calibrated TESS Light Curves for Machine Learning",
+      "summary": "arXiv:2612.04431v1 Announce Type: new Abstract: Machine-learned period and class estimators for variable stars are trained and evaluated on catalogue labels produced by earlier period searches, so they learn the errors of those searches and the evaluation cannot reveal them. Synt…",
+      "published_at": "2026-12-04T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.04431",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -78,10 +78,10 @@
       }
     },
     {
-      "title": "VENUS: An Intrinsically Ultra-faint, Strongly Lensed Galaxy Candidate at z~15",
-      "summary": "arXiv:2612.02562v1 Announce Type: new Abstract: The abundance of bright galaxies appears to decline rapidly toward $z\\sim15$. Yet little is known about the intrinsically fainter population, expected to dominate the earliest stages of galaxy assembly, which remains exceedingly dif…",
-      "published_at": "2026-12-03T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.02562",
+      "title": "Massive neutrinos meet emergent dark energy in light of DESI DR2",
+      "summary": "arXiv:2612.04453v1 Announce Type: new Abstract: Recent baryon acoustic oscillation (BAO) measurements from DESI have brought new opportunities and challenges to the study of the nature of dark energy and neutrino masses. In this work, we investigate the impact of emergent dark en…",
+      "published_at": "2026-12-04T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.04453",
       "tags": [
         "arxiv",
         "astro-ph"
