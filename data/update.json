@@ -1,7 +1,97 @@
 {
   "project": "SkyBrief",
-  "generated_at": "2026-12-06T18:49:49Z",
+  "generated_at": "2026-12-07T23:58:16Z",
   "items": [
+    {
+      "title": "Gaia DR4 Orbital and Mass Constraints on 14 Binaries Proposed to Host Black Holes",
+      "summary": "arXiv:2612.06390v1 Announce Type: new Abstract: Dynamical mass measurements are essential for determining the nature of binary companions. We revisit the orbits and companion masses of 14 binaries reported as confirmed or candidate black hole (BH) hosts, including systems subsequ…",
+      "published_at": "2026-12-07T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.06390",
+      "tags": [
+        "arxiv",
+        "astro-ph"
+      ],
+      "source": {
+        "name": "arXiv astro-ph (recent)",
+        "type": "rss",
+        "url": "https://rss.arxiv.org/rss/astro-ph"
+      }
+    },
+    {
+      "title": "ZENITH: Spectroscopic confirmation of a UV-luminous galaxy at $z \\approx 13.47$ in the COSMOS field",
+      "summary": "arXiv:2612.06395v1 Announce Type: new Abstract: We present JWST/NIRSpec PRISM spectroscopy of ZENITH-z13, a luminous galaxy in the COSMOS-Web field observed as part of the ZENITH survey. While ZENITH-z13 was selected as only a tentative $z\\approx 14$ candidate, a sharp continuum…",
+      "published_at": "2026-12-07T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.06395",
+      "tags": [
+        "arxiv",
+        "astro-ph"
+      ],
+      "source": {
+        "name": "arXiv astro-ph (recent)",
+        "type": "rss",
+        "url": "https://rss.arxiv.org/rss/astro-ph"
+      }
+    },
+    {
+      "title": "VESTRAL: resolved ISM, sub-parsec, star-by-star cosmological simulations of high-redshift galaxy formation",
+      "summary": "arXiv:2612.06398v1 Announce Type: new Abstract: We introduce VESTRAL, a new series of high-resolution cosmological hydrodynamical simulations of high-redshift galaxy formation. This simulation suite includes ~35 galaxies across ~11 zooms, evolved down to z=5.5 with stellar masses…",
+      "published_at": "2026-12-07T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.06398",
+      "tags": [
+        "arxiv",
+        "astro-ph"
+      ],
+      "source": {
+        "name": "arXiv astro-ph (recent)",
+        "type": "rss",
+        "url": "https://rss.arxiv.org/rss/astro-ph"
+      }
+    },
+    {
+      "title": "Joint FAST and VLA observations of J1351+0039: An isolated RELHIC candidate",
+      "summary": "arXiv:2612.06403v1 Announce Type: new Abstract: We present VLA D-configuration (VLA-D) $21\\text{ cm}$ observations of J1351+0039, a nearby ($d = 3.6\\text{ Mpc}$), isolated, optically dark HI cloud discovered with FAST. VLA-D confirms the FAST detection and reveals a compact, marg…",
+      "published_at": "2026-12-07T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.06403",
+      "tags": [
+        "arxiv",
+        "astro-ph"
+      ],
+      "source": {
+        "name": "arXiv astro-ph (recent)",
+        "type": "rss",
+        "url": "https://rss.arxiv.org/rss/astro-ph"
+      }
+    },
+    {
+      "title": "Does the Jet of M87* Precess or Wobble?",
+      "summary": "arXiv:2612.06406v1 Announce Type: new Abstract: The position angle (PA) of the M87 jet, observed with very long baseline interferometry, oscillates with a peak-to-peak amplitude of approximately $10^\\circ$ and a period of approximately 11 yr, a variation interpreted as Lense-Thir…",
+      "published_at": "2026-12-07T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.06406",
+      "tags": [
+        "arxiv",
+        "astro-ph"
+      ],
+      "source": {
+        "name": "arXiv astro-ph (recent)",
+        "type": "rss",
+        "url": "https://rss.arxiv.org/rss/astro-ph"
+      }
+    },
+    {
+      "title": "Disk Instability Models of Quasi-Periodic Eruptions and Other Recurring Nuclear Transients",
+      "summary": "arXiv:2612.06407v1 Announce Type: new Abstract: We describe phenomenological models in which quasi-periodic eruptions (QPEs) and other recurring nuclear transients (RNTs) are powered by unstable accretion disks, either warped disks that episodically tear or radiation pressure uns…",
+      "published_at": "2026-12-07T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.06407",
+      "tags": [
+        "arxiv",
+        "astro-ph"
+      ],
+      "source": {
+        "name": "arXiv astro-ph (recent)",
+        "type": "rss",
+        "url": "https://rss.arxiv.org/rss/astro-ph"
+      }
+    },
     {
       "title": "Organization Release: Exploring the Hidden Universe",
       "summary": "<img align=\"left\" alt=\"Exploring the Hidden Universe\" border=\"0\" hspace=\"4\" src=\"https://storage.noirlab.edu/media/archives/images/newsmini/exploring-the-hidden-universe.jpg\" />The night sky holds far more than our eyes can see. Stars emerge inside clouds of dust, stellar explosi…",
