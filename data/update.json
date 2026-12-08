@@ -1,12 +1,12 @@
 {
   "project": "SkyBrief",
-  "generated_at": "2026-12-07T23:58:16Z",
+  "generated_at": "2026-12-08T22:01:03Z",
   "items": [
     {
-      "title": "Gaia DR4 Orbital and Mass Constraints on 14 Binaries Proposed to Host Black Holes",
-      "summary": "arXiv:2612.06390v1 Announce Type: new Abstract: Dynamical mass measurements are essential for determining the nature of binary companions. We revisit the orbits and companion masses of 14 binaries reported as confirmed or candidate black hole (BH) hosts, including systems subsequ…",
-      "published_at": "2026-12-07T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.06390",
+      "title": "Jet- and Wind-Driven Evolution of Galaxy Structure in Radio-Loud and Radio-Quiet Quasars: Implications for the M-sigma Relation",
+      "summary": "arXiv:2612.08001v1 Announce Type: new Abstract: We present a unified framework for the evolution of massive elliptical galaxies that simultaneously accounts for the Sersic index, stellar velocity dispersion, star formation rate, nuclear stellar density, and the diversity of evolu…",
+      "published_at": "2026-12-08T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.08001",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -18,10 +18,10 @@
       }
     },
     {
-      "title": "ZENITH: Spectroscopic confirmation of a UV-luminous galaxy at $z \\approx 13.47$ in the COSMOS field",
-      "summary": "arXiv:2612.06395v1 Announce Type: new Abstract: We present JWST/NIRSpec PRISM spectroscopy of ZENITH-z13, a luminous galaxy in the COSMOS-Web field observed as part of the ZENITH survey. While ZENITH-z13 was selected as only a tentative $z\\approx 14$ candidate, a sharp continuum…",
-      "published_at": "2026-12-07T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.06395",
+      "title": "The Origin and Implications of Off-Nuclear Tidal Disruption Events",
+      "summary": "arXiv:2612.08187v1 Announce Type: new Abstract: Recent observations of tidal disruption events (TDEs) kiloparsecs away from their host galaxies' centers reveal the presence of off-nuclear supermassive black holes (SMBHs). Such SMBHs may reside in infalling satellites or have been…",
+      "published_at": "2026-12-08T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.08187",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -33,10 +33,10 @@
       }
     },
     {
-      "title": "VESTRAL: resolved ISM, sub-parsec, star-by-star cosmological simulations of high-redshift galaxy formation",
-      "summary": "arXiv:2612.06398v1 Announce Type: new Abstract: We introduce VESTRAL, a new series of high-resolution cosmological hydrodynamical simulations of high-redshift galaxy formation. This simulation suite includes ~35 galaxies across ~11 zooms, evolved down to z=5.5 with stellar masses…",
-      "published_at": "2026-12-07T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.06398",
+      "title": "ModElling the Chemo-dynamics in Hydrodynamical cosmological Analogues (MECHA) II: The accretion history of simulated satellite galaxies",
+      "summary": "arXiv:2612.08188v1 Announce Type: new Abstract: We investigate the hierarchical accretion history of satellite galaxies spanning five orders of magnitude in stellar mass using our high-resolution chemo-dynamical cosmological zoom-in simulations of the Local Group. Using particle…",
+      "published_at": "2026-12-08T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.08188",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -48,10 +48,10 @@
       }
     },
     {
-      "title": "Joint FAST and VLA observations of J1351+0039: An isolated RELHIC candidate",
-      "summary": "arXiv:2612.06403v1 Announce Type: new Abstract: We present VLA D-configuration (VLA-D) $21\\text{ cm}$ observations of J1351+0039, a nearby ($d = 3.6\\text{ Mpc}$), isolated, optically dark HI cloud discovered with FAST. VLA-D confirms the FAST detection and reveals a compact, marg…",
-      "published_at": "2026-12-07T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.06403",
+      "title": "The GECKOS survey: The Stars We Made Along the Way -- Star Formation Histories of Milky Way Analogues from the Magneticum Cosmological Simul…",
+      "summary": "arXiv:2612.08192v1 Announce Type: new Abstract: The emergence of a star formation main sequence (SFMS) across cosmic time suggests that galaxies grow in quasi-equilibrium until they quench. Recent work, however, points to a more episodic picture, in which galaxies cycle between s…",
+      "published_at": "2026-12-08T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.08192",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -63,10 +63,10 @@
       }
     },
     {
-      "title": "Does the Jet of M87* Precess or Wobble?",
-      "summary": "arXiv:2612.06406v1 Announce Type: new Abstract: The position angle (PA) of the M87 jet, observed with very long baseline interferometry, oscillates with a peak-to-peak amplitude of approximately $10^\\circ$ and a period of approximately 11 yr, a variation interpreted as Lense-Thir…",
-      "published_at": "2026-12-07T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.06406",
+      "title": "Enhanced N/O Ratios in Little Red Dots are from Supermassive Stars",
+      "summary": "arXiv:2612.08195v1 Announce Type: new Abstract: One of the most surprising discoveries by the James Webb Space Telescope to date are the 'Little Red Dots' (LRDs), an abundant population of bright compact galaxies at $z >$ 4 with unusual V-shaped spectra and little or no X-ray emi…",
+      "published_at": "2026-12-08T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.08195",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -78,10 +78,10 @@
       }
     },
     {
-      "title": "Disk Instability Models of Quasi-Periodic Eruptions and Other Recurring Nuclear Transients",
-      "summary": "arXiv:2612.06407v1 Announce Type: new Abstract: We describe phenomenological models in which quasi-periodic eruptions (QPEs) and other recurring nuclear transients (RNTs) are powered by unstable accretion disks, either warped disks that episodically tear or radiation pressure uns…",
-      "published_at": "2026-12-07T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.06407",
+      "title": "Dynamical Excitation of the Cold Classical Kuiper Belt",
+      "summary": "arXiv:2612.08196v1 Announce Type: new Abstract: The cold classical Kuiper belt (CCKB) is the solar system's most dynamically pristine population, yet it carries a residual velocity dispersion that standard mechanisms do not readily explain. Its free eccentricities and inclination…",
+      "published_at": "2026-12-08T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.08196",
       "tags": [
         "arxiv",
         "astro-ph"
