@@ -1,12 +1,12 @@
 {
   "project": "SkyBrief",
-  "generated_at": "2026-12-08T22:01:03Z",
+  "generated_at": "2026-12-10T01:02:20Z",
   "items": [
     {
-      "title": "Jet- and Wind-Driven Evolution of Galaxy Structure in Radio-Loud and Radio-Quiet Quasars: Implications for the M-sigma Relation",
-      "summary": "arXiv:2612.08001v1 Announce Type: new Abstract: We present a unified framework for the evolution of massive elliptical galaxies that simultaneously accounts for the Sersic index, stellar velocity dispersion, star formation rate, nuclear stellar density, and the diversity of evolu…",
-      "published_at": "2026-12-08T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.08001",
+      "title": "Lunar Crater Radio Telescope (LCRT) on the Far-Side of the Moon: NASA Innovative Advanced Concepts (NIAC) Phase 2 Report",
+      "summary": "arXiv:2612.11828v1 Announce Type: new Abstract: An ultra-long-wavelength radio telescope on the far side of the Moon would enable observations of the early Universe at wavelengths longer than 10 m (frequencies below 30 MHz), where critical cosmological signatures from the Dark Ag…",
+      "published_at": "2026-12-09T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.11828",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -18,10 +18,10 @@
       }
     },
     {
-      "title": "The Origin and Implications of Off-Nuclear Tidal Disruption Events",
-      "summary": "arXiv:2612.08187v1 Announce Type: new Abstract: Recent observations of tidal disruption events (TDEs) kiloparsecs away from their host galaxies' centers reveal the presence of off-nuclear supermassive black holes (SMBHs). Such SMBHs may reside in infalling satellites or have been…",
-      "published_at": "2026-12-08T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.08187",
+      "title": "Probing the Density-Dependent MIT Bag Model in Hybrid Stars: Structural, Rotational, and Oscillation Signatures",
+      "summary": "arXiv:2612.11840v1 Announce Type: new Abstract: We study how a density-dependent MIT bag pressure in the quark phase imprints on the observable properties of hybrid stars (HSs). The hadronic sector is described by the stiff MPA1 equation of state (EoS) and the hadron--quark trans…",
+      "published_at": "2026-12-09T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.11840",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -33,10 +33,10 @@
       }
     },
     {
-      "title": "ModElling the Chemo-dynamics in Hydrodynamical cosmological Analogues (MECHA) II: The accretion history of simulated satellite galaxies",
-      "summary": "arXiv:2612.08188v1 Announce Type: new Abstract: We investigate the hierarchical accretion history of satellite galaxies spanning five orders of magnitude in stellar mass using our high-resolution chemo-dynamical cosmological zoom-in simulations of the Local Group. Using particle…",
-      "published_at": "2026-12-08T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.08188",
+      "title": "Fourier Frequency-Dependent Inter-Band X-ray Time Lags in the Blazar Mrk 421 Using AstroSat",
+      "summary": "arXiv:2612.11845v1 Announce Type: new Abstract: We present the results of our analysis of 500 ks X-ray light curves of Mrk 421 from the Soft X-ray Imaging Telescope and the Large Area X-Ray Proportional Counter instrument onboard the Indian space telescope \\textit{AstroSat} durin…",
+      "published_at": "2026-12-09T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.11845",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -48,10 +48,10 @@
       }
     },
     {
-      "title": "The GECKOS survey: The Stars We Made Along the Way -- Star Formation Histories of Milky Way Analogues from the Magneticum Cosmological Simul…",
-      "summary": "arXiv:2612.08192v1 Announce Type: new Abstract: The emergence of a star formation main sequence (SFMS) across cosmic time suggests that galaxies grow in quasi-equilibrium until they quench. Recent work, however, points to a more episodic picture, in which galaxies cycle between s…",
-      "published_at": "2026-12-08T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.08192",
+      "title": "Spectroscopy of TESS-selected hot variable stars",
+      "summary": "arXiv:2612.11861v1 Announce Type: new Abstract: We report spectral types for over 300 stars selected as candidate hot subdwarf stars and shown to be variable by data from the Terrestrial Exoplanet Survey Satellite (TESS). Atmospheric parameters determined from low dispersion spec…",
+      "published_at": "2026-12-09T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.11861",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -63,10 +63,10 @@
       }
     },
     {
-      "title": "Enhanced N/O Ratios in Little Red Dots are from Supermassive Stars",
-      "summary": "arXiv:2612.08195v1 Announce Type: new Abstract: One of the most surprising discoveries by the James Webb Space Telescope to date are the 'Little Red Dots' (LRDs), an abundant population of bright compact galaxies at $z >$ 4 with unusual V-shaped spectra and little or no X-ray emi…",
-      "published_at": "2026-12-08T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.08195",
+      "title": "Beyond M87* and Sgr A*: Recovering Accretion States and Spins of Low-Luminosity AGN from Horizon-Scale Polarimetry",
+      "summary": "arXiv:2612.11877v1 Announce Type: new Abstract: The Event Horizon Telescope (EHT) has resolved polarized emission from two supermassive black holes, M87* and Sgr A*, on event-horizon scales. The proposed Black Hole Explorer (BHEX) mission would pair a space antenna with the EHT g…",
+      "published_at": "2026-12-09T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.11877",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -78,10 +78,10 @@
       }
     },
     {
-      "title": "Dynamical Excitation of the Cold Classical Kuiper Belt",
-      "summary": "arXiv:2612.08196v1 Announce Type: new Abstract: The cold classical Kuiper belt (CCKB) is the solar system's most dynamically pristine population, yet it carries a residual velocity dispersion that standard mechanisms do not readily explain. Its free eccentricities and inclination…",
-      "published_at": "2026-12-08T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.08196",
+      "title": "HD 155358: A Metal-poor Star's Quest for a Home in the Milky Way",
+      "summary": "arXiv:2612.11883v1 Announce Type: new Abstract: In this study, we present a detailed astrophysical and kinematic characterisation of the high-proper-motion star HD 155358 to investigate its possible Galactic origins. By combining ground-based high-resolution spectroscopy obtained…",
+      "published_at": "2026-12-09T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.11883",
       "tags": [
         "arxiv",
         "astro-ph"
