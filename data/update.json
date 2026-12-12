@@ -1,12 +1,26 @@
 {
   "project": "SkyBrief",
-  "generated_at": "2026-12-11T03:44:26Z",
+  "generated_at": "2026-12-12T03:37:40Z",
   "items": [
     {
-      "title": "Polarization Calibration Tensions in Cosmic Birefringence Measurements Using the CMB",
-      "summary": "arXiv:2612.13768v1 Announce Type: new Abstract: Cosmic birefringence has been reported with a statistical significance of $4.8\\sigma$ in a joint ACT and Planck analysis that calibrates Planck with Galactic dust and ACT with an optics model. In this work, instead of using Galactic…",
-      "published_at": "2026-12-10T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.13768",
+      "title": "Organization Release: DOE and NSF Mark Inauguration of Vera C. Rubin Observatory in Chile",
+      "summary": "<img align=\"left\" alt=\"NSF–DOE Vera C. Rubin Observatory Inauguration December 2026\" border=\"0\" hspace=\"4\" src=\"https://storage.noirlab.edu/media/archives/images/newsmini/noirlab2631a.jpg\" />NSF–DOE Vera C. Rubin Observatory was officially inaugurated today at its mountaintop sit…",
+      "published_at": "2026-12-11T21:56:33Z",
+      "url": "http://noirlab.edu/public/news/noirlab2631/",
+      "tags": [
+        "noirlab"
+      ],
+      "source": {
+        "name": "NOIRLab News",
+        "type": "rss",
+        "url": "https://noirlab.edu/public/news/feed/"
+      }
+    },
+    {
+      "title": "Galactic rotation curves from non-Dirichlet General Relativity without dark matter",
+      "summary": "arXiv:2612.15602v1 Announce Type: new Abstract: We investigate whether the galactic mass discrepancy can arise from a non-Dirichlet variational principle of General Relativity (ND-GR), without introducing dark matter haloes or modifying the Einstein--Hilbert (EH) action. Treating…",
+      "published_at": "2026-12-11T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.15602",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -18,10 +32,10 @@
       }
     },
     {
-      "title": "Comment on \"No Significant Rotation of the Spiral Structure in the IM Lup Protoplanetary Disk\"",
-      "summary": "arXiv:2612.13800v1 Announce Type: new Abstract: Time-domain analysis of protoplanetary disk structures provides insights into the physical processes operating in disks. Yoshida et al. (2025) reported the detection of winding motion of spiral structures in the dust continuum disk…",
-      "published_at": "2026-12-10T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.13800",
+      "title": "Dual AGNs from Supermassive Black Hole Pairs in Horizon Run 5",
+      "summary": "arXiv:2612.15611v1 Announce Type: new Abstract: We present the demographics of supermassive black hole (SMBH) pairs and dual active galactic nuclei (AGNs) in Horizon Run 5 (HR5), a cosmological hydrodynamic simulation with a gigaparsec-scale volume and kiloparsec resolution. Duri…",
+      "published_at": "2026-12-11T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.15611",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -33,10 +47,10 @@
       }
     },
     {
-      "title": "Cosmic filament evolution on gigaparsec scales: the view from AbacusSummit",
-      "summary": "arXiv:2612.13824v1 Announce Type: new Abstract: Cosmic filaments are challenging to identify and robustly characterize across cosmic time, thus limiting our ability to explore their potential as cosmological probes. Here, we characterize filament evolution in a $\\Lambda$CDM unive…",
-      "published_at": "2026-12-10T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.13824",
+      "title": "The Brightness of Starlink Version 3 Satellites",
+      "summary": "arXiv:2612.15623v1 Announce Type: new Abstract: The mean of apparent magnitudes for Starlink Version 3 satellites observed above 30 degrees elevation is 5.11 +/- 0.03. All of those magnitudes are brighter than the IAU recommended limits for protection of astronomical research act…",
+      "published_at": "2026-12-11T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.15623",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -48,10 +62,10 @@
       }
     },
     {
-      "title": "The Hot Neptune Initiative (HONEI) V: Three Hot Neptune Systems with Imaged Stellar Companions",
-      "summary": "arXiv:2612.13831v1 Announce Type: new Abstract: Hot Neptune planets occupy a scarce but valuable portion of the exoplanet census. These intrinsically rare planets offer insights into the birth environments of close-in planets, as they are too massive to lose atmospheres to therma…",
-      "published_at": "2026-12-10T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.13831",
+      "title": "VERITAS observations of blazar PKS 0446+11 coincident with astrophysical neutrino candidate IceCube-240105A",
+      "summary": "arXiv:2612.15630v1 Announce Type: new Abstract: We report on VERITAS observations of the IceCube-240105A region and the nearby flaring blazar PKS 0446+11. No significant gamma-ray excess was observed in the direction of PKS 0446+11 during 5.6 hours of VERITAS observations on 6, 1…",
+      "published_at": "2026-12-11T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.15630",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -63,10 +77,10 @@
       }
     },
     {
-      "title": "AT 2026lck: A New Galactic Recurrent Nova",
-      "summary": "arXiv:2612.13832v1 Announce Type: new Abstract: We present the discovery of AT 2026lck, a new Galactic recurrent nova with eruptions in 2026 and 2017, and the first discovered solely in modern time-domain surveys. AT 2026lck is the eleventh observationally confirmed Galactic recu…",
-      "published_at": "2026-12-10T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.13832",
+      "title": "A spur enters the fray: a new off-track feature in ATLAS--Aliqa Uma from Gaia DR4 and DES",
+      "summary": "arXiv:2612.15636v1 Announce Type: new Abstract: Stellar streams from disrupted globular clusters are sensitive to perturbations from otherwise invisible dark matter subhalos. These encounters should leave behind morphological disturbances like under-densities, discontinuities, an…",
+      "published_at": "2026-12-11T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.15636",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -78,10 +92,10 @@
       }
     },
     {
-      "title": "Dusty and Over-Pressured: High Radiation Pressures in Young, Massive Star Clusters in NGC 3256",
-      "summary": "arXiv:2612.13833v1 Announce Type: new Abstract: Stellar feedback (e.g., radiation, stellar winds, photo-ionization, supernovae) sets star formation efficiencies, drives cloud dispersal, shapes cluster evolution, and is highly dependent on the local environment. We present the fir…",
-      "published_at": "2026-12-10T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.13833",
+      "title": "Bridging Imaging and Spectroscopy: A Probabilistic Multi-Modal Framework for Galaxy Property Inference",
+      "summary": "arXiv:2612.15637v1 Announce Type: new Abstract: Recent advances in wide-area astronomical imaging surveys, such as DES, HSC-SSP, KiDS, and the current LSST, have enabled systematic cosmological studies based on large samples of galaxies and their observed properties. At the same…",
+      "published_at": "2026-12-11T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.15637",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -153,20 +167,6 @@
       "summary": "<img align=\"left\" alt=\"2026 ED138 orbital arc (with annotations)\" border=\"0\" hspace=\"4\" src=\"https://storage.noirlab.edu/media/archives/images/newsmini/noirlab2626a.jpg\" />In the outer reaches of our Solar System, beyond the orbit of Pluto, NSF–DOE Vera C. Rubin Observatory has s…",
       "published_at": "2026-10-27T18:45:00Z",
       "url": "http://noirlab.edu/public/news/noirlab2626/",
-      "tags": [
-        "noirlab"
-      ],
-      "source": {
-        "name": "NOIRLab News",
-        "type": "rss",
-        "url": "https://noirlab.edu/public/news/feed/"
-      }
-    },
-    {
-      "title": "Photo Release: Seagull Nebula Through the Eyes of NSF–DOE Vera C. Rubin Observatory Commissioning Camera",
-      "summary": "<img align=\"left\" alt=\"Seagull Nebula captured by NSF–DOE Vera C. Rubin Observatory ComCam\" border=\"0\" hspace=\"4\" src=\"https://storage.noirlab.edu/media/archives/images/newsmini/noirlab2625a.jpg\" />Two years ago this month, NSF–DOE Vera C. Rubin Observatory’s engineering test cam…",
-      "published_at": "2026-10-22T16:00:00Z",
-      "url": "http://noirlab.edu/public/news/noirlab2625/",
       "tags": [
         "noirlab"
       ],
