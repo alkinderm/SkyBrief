@@ -1,7 +1,97 @@
 {
   "project": "SkyBrief",
-  "generated_at": "2026-12-16T20:00:12Z",
+  "generated_at": "2026-12-17T16:49:22Z",
   "items": [
+    {
+      "title": "Ultracompact minihalo abundances and their implications for primordial black hole formation",
+      "summary": "arXiv:2612.25296v1 Announce Type: new Abstract: Ultracompact minihalos (UCMHs) and primordial black holes (PBHs) probe the same primordial density fluctuations, but form from overdensities of vastly different amplitudes. A cosmologically relevant PBH abundance therefore generical…",
+      "published_at": "2026-12-17T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.25296",
+      "tags": [
+        "arxiv",
+        "astro-ph"
+      ],
+      "source": {
+        "name": "arXiv astro-ph (recent)",
+        "type": "rss",
+        "url": "https://rss.arxiv.org/rss/astro-ph"
+      }
+    },
+    {
+      "title": "Tuning the Milky Way with bar resonances in Gaia DR4",
+      "summary": "arXiv:2612.25297v1 Announce Type: new Abstract: Resonances of the Milky Way's bar trap stars and create overdensities in the phase space of both the disc and the stellar halo. We use a novel method to locate these features in data from Gaia DR4, and use them to constrain the Gala…",
+      "published_at": "2026-12-17T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.25297",
+      "tags": [
+        "arxiv",
+        "astro-ph"
+      ],
+      "source": {
+        "name": "arXiv astro-ph (recent)",
+        "type": "rss",
+        "url": "https://rss.arxiv.org/rss/astro-ph"
+      }
+    },
+    {
+      "title": "BAQARO II: Reproducing Quasar Proximity Zones at $z\\approx6$ with Stochastic Lightcurves",
+      "summary": "arXiv:2612.25312v1 Announce Type: new Abstract: The H I Ly$\\alpha$ proximity zones of $z\\approx6$ quasars are commonly used to estimate quasar lifetimes. Under a constant-luminosity (\"lightbulb\") model, typical zones imply lifetimes of $\\sim10^{6}$ yr and the smallest ones less t…",
+      "published_at": "2026-12-17T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.25312",
+      "tags": [
+        "arxiv",
+        "astro-ph"
+      ],
+      "source": {
+        "name": "arXiv astro-ph (recent)",
+        "type": "rss",
+        "url": "https://rss.arxiv.org/rss/astro-ph"
+      }
+    },
+    {
+      "title": "V3101 Cyg as a Cataclysmic Variable Born with a Brown Dwarf Donor",
+      "summary": "arXiv:2612.25316v1 Announce Type: new Abstract: Cataclysmic variables descending from detached brown dwarf plus white dwarf binaries have long been predicted, but none have been found so far. Here we report a system whose origin is best explained by this scenario: V3101 Cyg. We m…",
+      "published_at": "2026-12-17T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.25316",
+      "tags": [
+        "arxiv",
+        "astro-ph"
+      ],
+      "source": {
+        "name": "arXiv astro-ph (recent)",
+        "type": "rss",
+        "url": "https://rss.arxiv.org/rss/astro-ph"
+      }
+    },
+    {
+      "title": "Forecasting the total and habitable zone exoplanet yield for the PLATO mission",
+      "summary": "arXiv:2612.25319v1 Announce Type: new Abstract: The PLATO mission will monitor hundreds of thousands of stars, making quantitative yield estimates essential for optimizing observing strategies and constraining planet-formation models. We update the expected total exoplanet yield…",
+      "published_at": "2026-12-17T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.25319",
+      "tags": [
+        "arxiv",
+        "astro-ph"
+      ],
+      "source": {
+        "name": "arXiv astro-ph (recent)",
+        "type": "rss",
+        "url": "https://rss.arxiv.org/rss/astro-ph"
+      }
+    },
+    {
+      "title": "The circumgalactic medium of $\\sim L^\\star$ galaxies at $z\\approx1.5$ traced by DESI: evidence that the inner CGM has not yet become thermal…",
+      "summary": "arXiv:2612.25325v1 Announce Type: new Abstract: Rest-frame UV absorption spectra are a primary probe of the circumgalactic medium (CGM), and are often interpreted assuming that they trace discrete clumps embedded in a hot, non-UV absorbing medium. We develop an alternative physic…",
+      "published_at": "2026-12-17T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.25325",
+      "tags": [
+        "arxiv",
+        "astro-ph"
+      ],
+      "source": {
+        "name": "arXiv astro-ph (recent)",
+        "type": "rss",
+        "url": "https://rss.arxiv.org/rss/astro-ph"
+      }
+    },
     {
       "title": "Science Release: Astronomers Discover Most Chemically Pristine Galaxy Ever Observed",
       "summary": "<img align=\"left\" alt=\"Artist&#x27;s illustration of pristine galaxy UMP-DLA-1\" border=\"0\" hspace=\"4\" src=\"https://storage.noirlab.edu/media/archives/images/newsmini/noirlab2632a.jpg\" />Using the Gemini South telescope in Chile, an international team of astronomers has discovered…",
@@ -14,96 +104,6 @@
         "name": "NOIRLab News",
         "type": "rss",
         "url": "https://noirlab.edu/public/news/feed/"
-      }
-    },
-    {
-      "title": "Independent Verification of Public 4MOST Data and of the 4MOST Level 1 Products",
-      "summary": "arXiv:2612.23084v1 Announce Type: new Abstract: The raw frames of the 4MOST surveys are public in the ESO archive from the night they are taken. We present specforge_4MOST, an open-source pipeline that reduces them to calibrated (Level 1) spectra with public inputs only. We use i…",
-      "published_at": "2026-12-16T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.23084",
-      "tags": [
-        "arxiv",
-        "astro-ph"
-      ],
-      "source": {
-        "name": "arXiv astro-ph (recent)",
-        "type": "rss",
-        "url": "https://rss.arxiv.org/rss/astro-ph"
-      }
-    },
-    {
-      "title": "bib: a browser interface to BPASS simple stellar populations",
-      "summary": "arXiv:2612.23099v1 Announce Type: new Abstract: We present bib, a web page and API for investigating simple stellar populations (SSPs) built from the Binary Population And Spectral Synthesis (BPASS) suite of stellar models. bib offers code-free investigation of the SSPs for quick…",
-      "published_at": "2026-12-16T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.23099",
-      "tags": [
-        "arxiv",
-        "astro-ph"
-      ],
-      "source": {
-        "name": "arXiv astro-ph (recent)",
-        "type": "rss",
-        "url": "https://rss.arxiv.org/rss/astro-ph"
-      }
-    },
-    {
-      "title": "Recent Brightening of the Night Sky in Southern Arizona: Zenith Trends from Five Dark Sky Network Stations",
-      "summary": "arXiv:2612.23109v1 Announce Type: new Abstract: We measure trends in zenith night-sky brightness (NSB) at Dark Sky Network stations in southern Arizona, 6 to 234 km from Tucson, and compare them with satellite trends in upward radiance from the Tucson and Phoenix metropolitan are…",
-      "published_at": "2026-12-16T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.23109",
-      "tags": [
-        "arxiv",
-        "astro-ph"
-      ],
-      "source": {
-        "name": "arXiv astro-ph (recent)",
-        "type": "rss",
-        "url": "https://rss.arxiv.org/rss/astro-ph"
-      }
-    },
-    {
-      "title": "The Geoscience and Observables of Hot Rocky Exoplanets",
-      "summary": "arXiv:2612.23114v1 Announce Type: new Abstract: The launch and early success of the James Webb Space Telescope (JWST) have opened the first practical observational window into the atmospheres and surfaces of rocky exoplanets. In the near term, the most accessible targets are warm…",
-      "published_at": "2026-12-16T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.23114",
-      "tags": [
-        "arxiv",
-        "astro-ph"
-      ],
-      "source": {
-        "name": "arXiv astro-ph (recent)",
-        "type": "rss",
-        "url": "https://rss.arxiv.org/rss/astro-ph"
-      }
-    },
-    {
-      "title": "Nuclear star clusters in the first billion years with VESTRAL",
-      "summary": "arXiv:2612.23120v1 Announce Type: new Abstract: Nuclear star clusters (NSCs) are among the densest stellar systems in the Universe, yet when and how they first form is unknown. We show that NSCs emerge naturally within the first billion years in VESTRAL, cosmological zoom-in simu…",
-      "published_at": "2026-12-16T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.23120",
-      "tags": [
-        "arxiv",
-        "astro-ph"
-      ],
-      "source": {
-        "name": "arXiv astro-ph (recent)",
-        "type": "rss",
-        "url": "https://rss.arxiv.org/rss/astro-ph"
-      }
-    },
-    {
-      "title": "Little Red Dots in the Mid-Infrared: Diversity and Clues to Their Physical Origins",
-      "summary": "arXiv:2612.23124v1 Announce Type: new Abstract: We present a systematic study of the rest-frame near- and mid-infrared (MIR) emission of individual Little Red Dots (LRDs), assembling all publicly available JWST/MIRI imaging covering 87 spectroscopically confirmed LRDs from A. de…",
-      "published_at": "2026-12-16T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.23124",
-      "tags": [
-        "arxiv",
-        "astro-ph"
-      ],
-      "source": {
-        "name": "arXiv astro-ph (recent)",
-        "type": "rss",
-        "url": "https://rss.arxiv.org/rss/astro-ph"
       }
     },
     {
