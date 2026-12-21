@@ -1,7 +1,97 @@
 {
   "project": "SkyBrief",
-  "generated_at": "2026-12-20T15:46:03Z",
+  "generated_at": "2026-12-21T19:54:12Z",
   "items": [
+    {
+      "title": "The Protocluster Environments of Little Red Dots",
+      "summary": "arXiv:2612.29499v1 Announce Type: new Abstract: We perform a systematic search for protoclusters around 38 spectroscopically confirmed Little Red Dots (LRDs) at $2.9\\lesssim z_{\\rm spec}\\lesssim10.4$ in COSMOS-Web: (i) we apply the Poisson Probability Method (PPM) to the COSMOS20…",
+      "published_at": "2026-12-21T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.29499",
+      "tags": [
+        "arxiv",
+        "astro-ph"
+      ],
+      "source": {
+        "name": "arXiv astro-ph (recent)",
+        "type": "rss",
+        "url": "https://rss.arxiv.org/rss/astro-ph"
+      }
+    },
+    {
+      "title": "Signatures of the first stars among local extremely metal-poor descendants. I. Population III IMF inference and detection prospects with JWS…",
+      "summary": "arXiv:2612.29501v1 Announce Type: new Abstract: Extremely metal-poor (EMP) stars in the local Universe carry the chemical imprint of the first supernovae (SNe), thus providing precious information on the initial mass function (IMF) of Population III (Pop III) stars. However, seve…",
+      "published_at": "2026-12-21T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.29501",
+      "tags": [
+        "arxiv",
+        "astro-ph"
+      ],
+      "source": {
+        "name": "arXiv astro-ph (recent)",
+        "type": "rss",
+        "url": "https://rss.arxiv.org/rss/astro-ph"
+      }
+    },
+    {
+      "title": "GalaxyFriends: Accelerating the Identification of Rare Objects in Photometric Catalogs with Machine Learning",
+      "summary": "arXiv:2612.29503v1 Announce Type: new Abstract: With the rise of large telescope surveys, searches for new examples of objects of interest have become increasingly computationally-expensive. Effectively leveraging the full power of these survey datasets requires us to design a wa…",
+      "published_at": "2026-12-21T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.29503",
+      "tags": [
+        "arxiv",
+        "astro-ph"
+      ],
+      "source": {
+        "name": "arXiv astro-ph (recent)",
+        "type": "rss",
+        "url": "https://rss.arxiv.org/rss/astro-ph"
+      }
+    },
+    {
+      "title": "Ferrying stars to the black hole: disruptions, plunges and inspirals with Caronte",
+      "summary": "arXiv:2612.29508v1 Announce Type: new Abstract: Stars and compact objects in galactic nuclei can reach the central massive black hole (MBH) through two-body relaxation. When this occurs, stars are tidally disrupted, while compact objects either plunge directly or spiral in throug…",
+      "published_at": "2026-12-21T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.29508",
+      "tags": [
+        "arxiv",
+        "astro-ph"
+      ],
+      "source": {
+        "name": "arXiv astro-ph (recent)",
+        "type": "rss",
+        "url": "https://rss.arxiv.org/rss/astro-ph"
+      }
+    },
+    {
+      "title": "Shape, kinematics, and cores of cosmologically motivated dry major merger remnants with supermassive black hole binaries",
+      "summary": "arXiv:2612.29513v1 Announce Type: new Abstract: Stellar cores in massive elliptical galaxies may record the action of supermassive black hole (SMBH) binaries, but reconstructing how much stellar mass these binaries eject remains challenging: the original density profile is unknow…",
+      "published_at": "2026-12-21T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.29513",
+      "tags": [
+        "arxiv",
+        "astro-ph"
+      ],
+      "source": {
+        "name": "arXiv astro-ph (recent)",
+        "type": "rss",
+        "url": "https://rss.arxiv.org/rss/astro-ph"
+      }
+    },
+    {
+      "title": "What Science Owes Itself",
+      "summary": "arXiv:2612.29518v1 Announce Type: new Abstract: Science confronts a moment where its foundations are being challenged like never before. For the first time, we are confronting new empirical findings not authored by people, but rather by probabilistic language models -- bringing a…",
+      "published_at": "2026-12-21T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.29518",
+      "tags": [
+        "arxiv",
+        "astro-ph"
+      ],
+      "source": {
+        "name": "arXiv astro-ph (recent)",
+        "type": "rss",
+        "url": "https://rss.arxiv.org/rss/astro-ph"
+      }
+    },
     {
       "title": "Science Release: Astronomers Discover Most Chemically Pristine Galaxy Ever Observed",
       "summary": "<img align=\"left\" alt=\"Artist&#x27;s illustration of pristine galaxy UMP-DLA-1\" border=\"0\" hspace=\"4\" src=\"https://storage.noirlab.edu/media/archives/images/newsmini/noirlab2632a.jpg\" />Using the Gemini South telescope in Chile, an international team of astronomers has discovered…",
