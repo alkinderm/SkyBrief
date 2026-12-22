@@ -1,12 +1,12 @@
 {
   "project": "SkyBrief",
-  "generated_at": "2026-12-21T19:54:12Z",
+  "generated_at": "2026-12-22T17:38:39Z",
   "items": [
     {
-      "title": "The Protocluster Environments of Little Red Dots",
-      "summary": "arXiv:2612.29499v1 Announce Type: new Abstract: We perform a systematic search for protoclusters around 38 spectroscopically confirmed Little Red Dots (LRDs) at $2.9\\lesssim z_{\\rm spec}\\lesssim10.4$ in COSMOS-Web: (i) we apply the Poisson Probability Method (PPM) to the COSMOS20…",
-      "published_at": "2026-12-21T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.29499",
+      "title": "Tip/tilt from Laser Guide Stars by Curvature Integration Based on a Multi-Layer Frozen-Flow Decomposition",
+      "summary": "arXiv:2612.31429v1 Announce Type: new Abstract: Laser guide stars (LGS) cannot measure the atmospheric tip/tilt (TT). TRUFFLE (Tip/tilt Reconstruction from Upwind Frozen-Flow Leading Edges) recovers it from TT-free LGS wavefront-sensor data: after a frozen-flow decomposition into…",
+      "published_at": "2026-12-22T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.31429",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -18,10 +18,10 @@
       }
     },
     {
-      "title": "Signatures of the first stars among local extremely metal-poor descendants. I. Population III IMF inference and detection prospects with JWS…",
-      "summary": "arXiv:2612.29501v1 Announce Type: new Abstract: Extremely metal-poor (EMP) stars in the local Universe carry the chemical imprint of the first supernovae (SNe), thus providing precious information on the initial mass function (IMF) of Population III (Pop III) stars. However, seve…",
-      "published_at": "2026-12-21T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.29501",
+      "title": "Comparing the Standards of Evidence for Recent Life Detection Claims",
+      "summary": "arXiv:2612.31440v1 Announce Type: new Abstract: This paper applies the five questions of the standards of evidence framework developed by Meadows et al. (2022) to eleven biosignature and technosignature claims made between 1906 and 2024. None of the eleven claims has ruled out ab…",
+      "published_at": "2026-12-22T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.31440",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -33,10 +33,10 @@
       }
     },
     {
-      "title": "GalaxyFriends: Accelerating the Identification of Rare Objects in Photometric Catalogs with Machine Learning",
-      "summary": "arXiv:2612.29503v1 Announce Type: new Abstract: With the rise of large telescope surveys, searches for new examples of objects of interest have become increasingly computationally-expensive. Effectively leveraging the full power of these survey datasets requires us to design a wa…",
-      "published_at": "2026-12-21T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.29503",
+      "title": "Oscillon Decay via Kinetic Coupling after E-model $\\alpha$-attractor Inflation",
+      "summary": "arXiv:2612.31464v1 Announce Type: new Abstract: We study post-inflationary oscillon dynamics in an E-model $\\alpha$-attractor scenario in which the inflaton is kinetically coupled to an ultralight axion. We perform nonlinear three-dimensional lattice simulations using GABE to inv…",
+      "published_at": "2026-12-22T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.31464",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -48,10 +48,10 @@
       }
     },
     {
-      "title": "Ferrying stars to the black hole: disruptions, plunges and inspirals with Caronte",
-      "summary": "arXiv:2612.29508v1 Announce Type: new Abstract: Stars and compact objects in galactic nuclei can reach the central massive black hole (MBH) through two-body relaxation. When this occurs, stars are tidally disrupted, while compact objects either plunge directly or spiral in throug…",
-      "published_at": "2026-12-21T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.29508",
+      "title": "Assessing the robustness of dark siren $H_0$ measurements: galaxy likelihood modelling and population dependent selection effects",
+      "summary": "arXiv:2612.31473v1 Announce Type: new Abstract: Gravitational wave (GW) dark standard sirens provide an independent approach to measuring the Hubble constant ($H_0$) by statistically marginalizing over potential host galaxies within the GW localization volume. The resulting const…",
+      "published_at": "2026-12-22T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.31473",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -63,10 +63,10 @@
       }
     },
     {
-      "title": "Shape, kinematics, and cores of cosmologically motivated dry major merger remnants with supermassive black hole binaries",
-      "summary": "arXiv:2612.29513v1 Announce Type: new Abstract: Stellar cores in massive elliptical galaxies may record the action of supermassive black hole (SMBH) binaries, but reconstructing how much stellar mass these binaries eject remains challenging: the original density profile is unknow…",
-      "published_at": "2026-12-21T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.29513",
+      "title": "How is the Neptune Desert Populated? Insights from 20 Newly Validated Planets",
+      "summary": "arXiv:2612.31483v1 Announce Type: new Abstract: Neptune-sized planets on close-in orbits are notably rare, a distinctive gap known as the ``Neptune desert.\" Recent observational and theoretical work suggests that the desert may be populated with stripped cores of Jovian-mass prog…",
+      "published_at": "2026-12-22T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.31483",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -78,10 +78,10 @@
       }
     },
     {
-      "title": "What Science Owes Itself",
-      "summary": "arXiv:2612.29518v1 Announce Type: new Abstract: Science confronts a moment where its foundations are being challenged like never before. For the first time, we are confronting new empirical findings not authored by people, but rather by probabilistic language models -- bringing a…",
-      "published_at": "2026-12-21T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.29518",
+      "title": "XRISM reveals line-of-sight sloshing of the intracluster medium around the cool core at rest in the Ophiuchus galaxy cluster",
+      "summary": "arXiv:2612.31484v1 Announce Type: new Abstract: We present XRISM Resolve observations of the Ophiuchus galaxy cluster covering the cool core and the surrounding intracluster medium (ICM) out to ~ 160 kpc, combining a new north-western pointing with the central and south-eastern p…",
+      "published_at": "2026-12-22T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.31484",
       "tags": [
         "arxiv",
         "astro-ph"
