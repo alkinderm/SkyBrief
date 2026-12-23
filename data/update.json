@@ -1,12 +1,12 @@
 {
   "project": "SkyBrief",
-  "generated_at": "2026-12-22T17:38:39Z",
+  "generated_at": "2026-12-23T17:29:40Z",
   "items": [
     {
-      "title": "Tip/tilt from Laser Guide Stars by Curvature Integration Based on a Multi-Layer Frozen-Flow Decomposition",
-      "summary": "arXiv:2612.31429v1 Announce Type: new Abstract: Laser guide stars (LGS) cannot measure the atmospheric tip/tilt (TT). TRUFFLE (Tip/tilt Reconstruction from Upwind Frozen-Flow Leading Edges) recovers it from TT-free LGS wavefront-sensor data: after a frozen-flow decomposition into…",
-      "published_at": "2026-12-22T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.31429",
+      "title": "A Search of Rubin Observatory Data for Ultrafast Rotators That Violate the Loeb Barrier",
+      "summary": "arXiv:2612.35576v1 Announce Type: new Abstract: Rubin data reveal candidate kilometer-sized asteroids rotating in minutes. Loeb (2026) took iron strength as the ceiling on the tension-limited spin of natural bodies and named it the Loeb Barrier. An elastic sphere of diameter D an…",
+      "published_at": "2026-12-23T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.35576",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -18,10 +18,10 @@
       }
     },
     {
-      "title": "Comparing the Standards of Evidence for Recent Life Detection Claims",
-      "summary": "arXiv:2612.31440v1 Announce Type: new Abstract: This paper applies the five questions of the standards of evidence framework developed by Meadows et al. (2022) to eleven biosignature and technosignature claims made between 1906 and 2024. None of the eleven claims has ruled out ab…",
-      "published_at": "2026-12-22T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.31440",
+      "title": "Weighing neutron stars and white dwarfs in wide accreting binaries",
+      "summary": "arXiv:2612.35582v1 Announce Type: new Abstract: Neutron-star masses probe cold matter at several times nuclear density and the supernovae that form them, and white-dwarf masses decide whether accreting white dwarfs explode as type Ia supernovae. Precise masses come mostly from sh…",
+      "published_at": "2026-12-23T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.35582",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -33,10 +33,10 @@
       }
     },
     {
-      "title": "Oscillon Decay via Kinetic Coupling after E-model $\\alpha$-attractor Inflation",
-      "summary": "arXiv:2612.31464v1 Announce Type: new Abstract: We study post-inflationary oscillon dynamics in an E-model $\\alpha$-attractor scenario in which the inflaton is kinetically coupled to an ultralight axion. We perform nonlinear three-dimensional lattice simulations using GABE to inv…",
-      "published_at": "2026-12-22T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.31464",
+      "title": "Leaky Dust Traps in Planet-Embedded Protoplanetary Disks: Robust Leakage across Codes and Dust-Diffusion Closures",
+      "summary": "arXiv:2612.35594v1 Announce Type: new Abstract: Pressure maxima outside planet-opened gaps can trap drifting dust, but global disk simulations show that these traps leak substantially. We test how strongly this leakage depends on the numerical scheme and on the dust-diffusion clo…",
+      "published_at": "2026-12-23T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.35594",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -48,10 +48,10 @@
       }
     },
     {
-      "title": "Assessing the robustness of dark siren $H_0$ measurements: galaxy likelihood modelling and population dependent selection effects",
-      "summary": "arXiv:2612.31473v1 Announce Type: new Abstract: Gravitational wave (GW) dark standard sirens provide an independent approach to measuring the Hubble constant ($H_0$) by statistically marginalizing over potential host galaxies within the GW localization volume. The resulting const…",
-      "published_at": "2026-12-22T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.31473",
+      "title": "First mid-infrared detection of OH$^+$ rotational emission: JWST/MIRI observations of highly excited OH$^+$ and OH in the Crab Nebula",
+      "summary": "arXiv:2612.35596v1 Announce Type: new Abstract: We report the detection of pure rotational emissions from OH$^+$ and OH in archival JWST/MIRI spectra of a dense molecular knot in the Crab Nebula, a region exposed to the intense synchrotron radiation of the pulsar wind nebula. OH$…",
+      "published_at": "2026-12-23T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.35596",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -63,10 +63,10 @@
       }
     },
     {
-      "title": "How is the Neptune Desert Populated? Insights from 20 Newly Validated Planets",
-      "summary": "arXiv:2612.31483v1 Announce Type: new Abstract: Neptune-sized planets on close-in orbits are notably rare, a distinctive gap known as the ``Neptune desert.\" Recent observational and theoretical work suggests that the desert may be populated with stripped cores of Jovian-mass prog…",
-      "published_at": "2026-12-22T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.31483",
+      "title": "The orbit of the recurrent nova T Coronae Borealis as seen by Gaia and analysed with Claude",
+      "summary": "arXiv:2612.35597v1 Announce Type: new Abstract: T Coronae Borealis, a symbiotic recurrent nova expected to erupt soon, contains a massive white dwarf (WD) accreting from a red giant (RG) in a $P_{\\rm orb} \\simeq 227.6$ d orbit. Its component masses, and hence whether the WD is gr…",
+      "published_at": "2026-12-23T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.35597",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -78,10 +78,10 @@
       }
     },
     {
-      "title": "XRISM reveals line-of-sight sloshing of the intracluster medium around the cool core at rest in the Ophiuchus galaxy cluster",
-      "summary": "arXiv:2612.31484v1 Announce Type: new Abstract: We present XRISM Resolve observations of the Ophiuchus galaxy cluster covering the cool core and the surrounding intracluster medium (ICM) out to ~ 160 kpc, combining a new north-western pointing with the central and south-eastern p…",
-      "published_at": "2026-12-22T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.31484",
+      "title": "How do cosmic rays penetrate molecular clouds?",
+      "summary": "arXiv:2612.35600v1 Announce Type: new Abstract: Low-energy cosmic rays (CRs) are the primary source of ionization and heating in dense gas, which makes it essential to understand how such particles penetrate molecular clouds. We analyze and compare the regime of free-streaming pr…",
+      "published_at": "2026-12-23T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.35600",
       "tags": [
         "arxiv",
         "astro-ph"
