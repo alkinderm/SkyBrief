@@ -1,12 +1,12 @@
 {
   "project": "SkyBrief",
-  "generated_at": "2026-12-24T17:23:57Z",
+  "generated_at": "2026-12-25T17:19:01Z",
   "items": [
     {
-      "title": "Local Line Dance: Tracing the Local Group motion with the Hubble Flow",
-      "summary": "arXiv:2612.37785v1 Announce Type: new Abstract: Observations of radial velocities and Tip-of-the-Red-Giant-Branch-based distances $d < 5$ Mpc from the Local Group barycentre are presented for 78 isolated galaxies. A dozen new isolated dwarf galaxies within this volume are added,…",
-      "published_at": "2026-12-24T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.37785",
+      "title": "Wide unseen companions to white dwarfs within 500pc from joint Gaia DR4 and multi-epoch archival astrometry",
+      "summary": "arXiv:2612.39784v1 Announce Type: new Abstract: White dwarfs (WDs) are well suited to searches for unseen companions because photometry alone can rule out main-sequence companions. Gaia Data Release 4 (DR4) provides orbits for such binaries only up to periods of ~6.5 yr, just bey…",
+      "published_at": "2026-12-25T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.39784",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -18,10 +18,10 @@
       }
     },
     {
-      "title": "Spatially Resolved Crowding Bias, Completeness, and Photometric Uncertainty Maps from 2MASS Atlas Images of the Galactic Bulge",
-      "summary": "arXiv:2612.37787v1 Announce Type: new Abstract: Toward the Galactic bulge, light from unresolved or resolved neighbors makes stars appear brighter than they are, and some stars are not detected at all because they are blended with brighter neighbors. We measure both these crowdin…",
-      "published_at": "2026-12-24T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.37787",
+      "title": "Little Red Dots Reside in Low-Mass Dark-Matter Halos",
+      "summary": "arXiv:2612.39803v1 Announce Type: new Abstract: We estimate the dark-matter halo masses of Little Red Dots (LRDs) from their compact sizes and inferred stellar masses. To this end, we develop a simple physical model connecting galaxy sizes and stellar masses to halo properties, i…",
+      "published_at": "2026-12-25T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.39803",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -33,10 +33,10 @@
       }
     },
     {
-      "title": "Gamma rays from dark matter annihilation in the triaxial halo of the Milky Way",
-      "summary": "arXiv:2612.37796v1 Announce Type: new Abstract: Recent results from Galactic astrometric surveys, such as Gaia, and from hydrodynamical cold dark matter simulations of Milky Way-like galaxies have shown that the Galactic dark matter halo likely deviates from spherical symmetry. I…",
-      "published_at": "2026-12-24T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.37796",
+      "title": "Identifying Subpopulations and Outliers in the GWTC-5.0 Binary Black Hole Merger Population With UMAP",
+      "summary": "arXiv:2612.39814v1 Announce Type: new Abstract: Population studies of LIGO/Virgo/KAGRA binary black hole (BBH) mergers often use strongly parametrized models that may obscure unexpected features, but the expanded gravitational wave transient catalog (GWTC) now enables flexible, a…",
+      "published_at": "2026-12-25T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.39814",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -48,10 +48,10 @@
       }
     },
     {
-      "title": "Hint of a Return? Steady Disk Polarization and a 6-8 keV Rise in 4U 1957+115",
-      "summary": "arXiv:2612.37799v1 Announce Type: new Abstract: We present the results of a second X-ray polarimetric observation of 4U 1957+115, a persistent black hole low-mass X-ray binary. IXPE observed this source in October and November 2025 for a net exposure of ~690 ks, simultaneously wi…",
-      "published_at": "2026-12-24T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.37799",
+      "title": "Synthetic emission lines tracing multiphase interstellar medium and outflows in the FIRE cosmological simulations",
+      "summary": "arXiv:2612.39822v1 Announce Type: new Abstract: We present a new pipeline to generate spatially-resolved Integral Field Unit (IFU) data cubes from FIRE cosmological zoom-in simulations. Applying it, we model fifteen UV-to-FIR emission lines in a massive galaxy ($M_\\star \\approx 1…",
+      "published_at": "2026-12-25T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.39822",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -63,10 +63,10 @@
       }
     },
     {
-      "title": "Phase Transition Dynamics in The Gaseous Halo I: Conditions for Sustaining a Hot Multi-Phase Medium",
-      "summary": "arXiv:2612.37842v1 Announce Type: new Abstract: The formation of the multi-phase structure of the circumgalactic medium is crucial for regulating the net mass accretion rate onto the Galactic disk, which subsequently fuels star formation. In this study, we investigate the phase t…",
-      "published_at": "2026-12-24T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.37842",
+      "title": "Making a case for Case B: Dissecting the long-period WR + Be binary WR 143 with HERMES and Gaia",
+      "summary": "arXiv:2612.39865v1 Announce Type: new Abstract: Long-period Wolf-Rayet binaries can serve as benchmark systems to calibrate Case B mass transfer in massive binary stars. While binary evolution models predict a considerable population descending from such a mass transfer phase, ob…",
+      "published_at": "2026-12-25T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.39865",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -78,10 +78,10 @@
       }
     },
     {
-      "title": "Evidence for a TeV Halo around B0611+22 from HAWC Observations of the IC 443 Region",
-      "summary": "arXiv:2612.37881v1 Announce Type: new Abstract: Previous HAWC observations of the IC 443 region showed that a new extended component is also present in the region, independent from the emission of the supernova remnant. This extended source has a relatively hard spectrum with an…",
-      "published_at": "2026-12-24T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.37881",
+      "title": "Magnetic field, accretion, and planet of the youngest known transiting-planet host",
+      "summary": "arXiv:2612.39870v1 Announce Type: new Abstract: We present a new study of the planet-hosting T Tauri star IRAS04125+2902 from SPIRou spectra collected at the CFHT, extending our previous data over one season and including a transit of the close-in planet. Following a detailed spe…",
+      "published_at": "2026-12-25T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.39870",
       "tags": [
         "arxiv",
         "astro-ph"
