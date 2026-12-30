@@ -1,12 +1,12 @@
 {
   "project": "SkyBrief",
-  "generated_at": "2026-12-29T18:14:05Z",
+  "generated_at": "2026-12-30T22:47:41Z",
   "items": [
     {
-      "title": "Sub-Arcsecond 2D Optical Imaging and Host-Deblended Light Curves of Quasars from Gaia DR4 1D Scans",
-      "summary": "arXiv:2612.41471v1 Announce Type: new Abstract: Host-galaxy, circum-nuclear, or optical-jet light within $0.1''$--$1''$ of a quasar can shift its optical centroid and dilute nuclear variability, yet space imaging covers few quasars. Gaia Data Release 4 publishes 66-month pixel sc…",
-      "published_at": "2026-12-29T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.41471",
+      "title": "On the equilibrium and stability of rapidly and uniformly rotating stars",
+      "summary": "arXiv:2612.45416v1 Announce Type: new Abstract: We develop an ``adiabatic spin-up model'' (ASUM) to study the impact of rotation on main sequence stars. The ASUM assumes that fluid elements preserve their entropy upon being torqued to an angular velocity $\\Omega$, and decomposes…",
+      "published_at": "2026-12-30T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.45416",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -18,10 +18,10 @@
       }
     },
     {
-      "title": "Fast, accurate integration of coupled radiative transfer and chemistry",
-      "summary": "arXiv:2612.41473v1 Announce Type: new Abstract: We present an adaptive timestep radiative transfer scheme to capture evolving ionization fronts, with a second-order predictor-corrector integrator for coupled evolution of radiation and chemistry. This scheme, coupled with reverse…",
-      "published_at": "2026-12-29T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.41473",
+      "title": "Multiband deep radio survey of stellar objects in the Sco OB1 field",
+      "summary": "arXiv:2612.45427v1 Announce Type: new Abstract: Large radio surveys are an ideal tool for studying stellar populations at different stages of evolution. When conducted across multiple frequency bands, they enable the study of radiation mechanisms in the radio sources. They are pa…",
+      "published_at": "2026-12-30T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.45427",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -33,10 +33,10 @@
       }
     },
     {
-      "title": "OCEANS of feedback: the incidence and properties of ionized-gas outflows in Extreme Emission-Line galaxies at $z=4-9$",
-      "summary": "arXiv:2612.41476v1 Announce Type: new Abstract: We investigate the incidence and properties of ionized-gas outflows in a sample of 228 Extreme Emission-Line galaxies (EELGs) at $z\\sim4-9$, using high-resolution (R$\\sim2700$) JWST/NIRSpec spectroscopy in the EGS, GOODS-North, and…",
-      "published_at": "2026-12-29T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.41476",
+      "title": "Revisiting V375 Cep and NGC 7142 in the Gaia Era: An Eclipsing Binary and Its Open Cluster Environment",
+      "summary": "arXiv:2612.45433v1 Announce Type: new Abstract: We present a comprehensive analysis of the detached eclipsing binary V375 Cep and its host open cluster NGC 7142 by combining photometric, spectroscopic, astrometric, chemical, and evolutionary constraints. For the first time, the s…",
+      "published_at": "2026-12-30T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.45433",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -48,10 +48,10 @@
       }
     },
     {
-      "title": "Oxygen Fractionation in Massive Young Stellar Objects as a Test for Protoplanetary Inheritance",
-      "summary": "arXiv:2612.41481v1 Announce Type: new Abstract: We present high-resolution, near-infrared spectroscopy of CO isotopologues ($^{12}$C$^{16}$O, $^{12}$C$^{18}$O, $^{12}$C$^{17}$O, and $^{13}$C$^{16}$O) toward eight massive ($>8\\,M_{\\odot}$) young stellar objects (MYSOs) using IRTF-…",
-      "published_at": "2026-12-29T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.41481",
+      "title": "Superradiant dark photon clouds around slowly spinning primordial black holes",
+      "summary": "arXiv:2612.45448v1 Announce Type: new Abstract: We show that sub-solar mass primordial black holes (PBHs) can grow cosmologically stable dark photon clouds around them through rotational superradiance, even for the sub-percent level spin parameters expected in standard PBH format…",
+      "published_at": "2026-12-30T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.45448",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -63,10 +63,10 @@
       }
     },
     {
-      "title": "RUBIES-EGS-9809 revisited: Radio, submillimetre and x-ray constraints on a dust-obscured quasar at z = 5.7",
-      "summary": "arXiv:2612.41487v1 Announce Type: new Abstract: RUBIES-EGS-9809 is a dust-obscured broad-line AGN at $z=5.70$ that has been interpreted as a quenching candidate. We re-examine it with previously unused archival data. Its SCUBA-2 counterpart has $S_{850}=2.30\\pm0.26$ mJy, about fi…",
-      "published_at": "2026-12-29T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.41487",
+      "title": "Luminous red novae: outer lobe overflow and the uncertainty in progenitor masses",
+      "summary": "arXiv:2612.45464v1 Announce Type: new Abstract: The masses of luminous red nova progenitors are inferred from archival photometry, and yellow supergiant progenitors are commonly interpreted as donors that have faded on the way to a delayed dynamical instability. We follow donors…",
+      "published_at": "2026-12-30T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.45464",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -78,10 +78,10 @@
       }
     },
     {
-      "title": "The multiple phases of the build-up of the GC system of NGC 5128 out to $\\sim$32 $R_{\\rm e}$. Ages and metallicities from 12-band SED fittin…",
-      "summary": "arXiv:2612.41506v1 Announce Type: new Abstract: Context. The system of globular clusters (GCs) in NGC 5128, the nearest giant early-type galaxy, preserves a record of its assembly history. Aims. We aim to derive ages and metallicities for a large sample of GCs out to large galact…",
-      "published_at": "2026-12-29T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.41506",
+      "title": "Correcting underestimated surface densities of molecular clouds derived from $Herschel$ images by single-temperature fitting",
+      "summary": "arXiv:2612.45485v1 Announce Type: new Abstract: Surface densities $\\Sigma$ of molecular clouds are derived by fitting one modified blackbody to each pixel of far-infrared images. In dense structures, the fitted temperature is dominated by the warmer material along the line of sig…",
+      "published_at": "2026-12-30T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.45485",
       "tags": [
         "arxiv",
         "astro-ph"
