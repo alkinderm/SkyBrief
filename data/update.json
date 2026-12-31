@@ -1,12 +1,12 @@
 {
   "project": "SkyBrief",
-  "generated_at": "2026-12-30T22:47:41Z",
+  "generated_at": "2026-12-31T18:00:59Z",
   "items": [
     {
-      "title": "On the equilibrium and stability of rapidly and uniformly rotating stars",
-      "summary": "arXiv:2612.45416v1 Announce Type: new Abstract: We develop an ``adiabatic spin-up model'' (ASUM) to study the impact of rotation on main sequence stars. The ASUM assumes that fluid elements preserve their entropy upon being torqued to an angular velocity $\\Omega$, and decomposes…",
-      "published_at": "2026-12-30T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.45416",
+      "title": "Rapid Gravitational-Wave Inference with Batched Parallel Tempering",
+      "summary": "arXiv:2612.47196v1 Announce Type: new Abstract: Updates to waveform models or detector calibration can shift the inferred masses and spins of merging black holes. Distinguishing such shifts from Monte Carlo fluctuations requires repeated analyses that can take hours each. Using a…",
+      "published_at": "2026-12-31T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.47196",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -18,10 +18,10 @@
       }
     },
     {
-      "title": "Multiband deep radio survey of stellar objects in the Sco OB1 field",
-      "summary": "arXiv:2612.45427v1 Announce Type: new Abstract: Large radio surveys are an ideal tool for studying stellar populations at different stages of evolution. When conducted across multiple frequency bands, they enable the study of radiation mechanisms in the radio sources. They are pa…",
-      "published_at": "2026-12-30T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.45427",
+      "title": "Self-Supervised Contrastive Learning of DESI Quasar Spectra",
+      "summary": "arXiv:2612.47212v1 Announce Type: new Abstract: Surveys now produce millions of quasar spectra, but most machine-learning tools for them are trained for one task on many labels. We present the REstframe SPECtral Transformer (RESPECT), an encoder trained with a contrastive objecti…",
+      "published_at": "2026-12-31T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.47212",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -33,10 +33,10 @@
       }
     },
     {
-      "title": "Revisiting V375 Cep and NGC 7142 in the Gaia Era: An Eclipsing Binary and Its Open Cluster Environment",
-      "summary": "arXiv:2612.45433v1 Announce Type: new Abstract: We present a comprehensive analysis of the detached eclipsing binary V375 Cep and its host open cluster NGC 7142 by combining photometric, spectroscopic, astrometric, chemical, and evolutionary constraints. For the first time, the s…",
-      "published_at": "2026-12-30T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.45433",
+      "title": "Local Kinematics of the Galactic Disk from Open Clusters in Gaia DR3",
+      "summary": "arXiv:2612.47223v1 Announce Type: new Abstract: We investigate the kinematic structure of the Galactic disk in the solar neighbourhood using Gaia Data Release 3 (Gaia DR3) observations of 422 open clusters (OCs) initially selected within 1.1 kpc. Cluster membership was determined…",
+      "published_at": "2026-12-31T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.47223",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -48,10 +48,10 @@
       }
     },
     {
-      "title": "Superradiant dark photon clouds around slowly spinning primordial black holes",
-      "summary": "arXiv:2612.45448v1 Announce Type: new Abstract: We show that sub-solar mass primordial black holes (PBHs) can grow cosmologically stable dark photon clouds around them through rotational superradiance, even for the sub-percent level spin parameters expected in standard PBH format…",
-      "published_at": "2026-12-30T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.45448",
+      "title": "The dominance of products of stellar mergers among core-helium-burning massive stars",
+      "summary": "arXiv:2612.47229v1 Announce Type: new Abstract: Massive stars ($\\gtrsim 8 M_\\odot$) drive the evolution of star-forming galaxies. Across different metallicities, $\\sim$70% of them are born with a binary companion that is close enough to induce mass transfer. In about half of thes…",
+      "published_at": "2026-12-31T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.47229",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -63,10 +63,10 @@
       }
     },
     {
-      "title": "Luminous red novae: outer lobe overflow and the uncertainty in progenitor masses",
-      "summary": "arXiv:2612.45464v1 Announce Type: new Abstract: The masses of luminous red nova progenitors are inferred from archival photometry, and yellow supergiant progenitors are commonly interpreted as donors that have faded on the way to a delayed dynamical instability. We follow donors…",
-      "published_at": "2026-12-30T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.45464",
+      "title": "The long-term impact of large-amplitude initial magnetic fields in binary neutron star mergers",
+      "summary": "arXiv:2612.47263v1 Announce Type: new Abstract: Magnetic fields are central to jet launching in binary neutron star merger remnants. These fields are amplified and reorganised by magnetohydrodynamic turbulence, which remains prohibitively expensive to resolve in long-term numeric…",
+      "published_at": "2026-12-31T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.47263",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -78,10 +78,10 @@
       }
     },
     {
-      "title": "Correcting underestimated surface densities of molecular clouds derived from $Herschel$ images by single-temperature fitting",
-      "summary": "arXiv:2612.45485v1 Announce Type: new Abstract: Surface densities $\\Sigma$ of molecular clouds are derived by fitting one modified blackbody to each pixel of far-infrared images. In dense structures, the fitted temperature is dominated by the warmer material along the line of sig…",
-      "published_at": "2026-12-30T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.45485",
+      "title": "Effects of Bosonic Dark Matter on the Structural Properties of Quark Stars",
+      "summary": "arXiv:2612.47283v1 Announce Type: new Abstract: In the present work the mass-radius relationships, tidal deformabilities and radial stability analysis of Strange Quark Stars (QS) admixed with strongly self-interacting bosonic Dark Matter (DM) are calculated. The Equation of State…",
+      "published_at": "2026-12-31T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.47283",
       "tags": [
         "arxiv",
         "astro-ph"
