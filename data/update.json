@@ -1,12 +1,12 @@
 {
   "project": "SkyBrief",
-  "generated_at": "2026-12-31T18:00:59Z",
+  "generated_at": "2027-01-01T18:25:56Z",
   "items": [
     {
-      "title": "Rapid Gravitational-Wave Inference with Batched Parallel Tempering",
-      "summary": "arXiv:2612.47196v1 Announce Type: new Abstract: Updates to waveform models or detector calibration can shift the inferred masses and spins of merging black holes. Distinguishing such shifts from Monte Carlo fluctuations requires repeated analyses that can take hours each. Using a…",
-      "published_at": "2026-12-31T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.47196",
+      "title": "PROTEUS: simulating the coupled interior-atmosphere evolution of rocky planets through deep time",
+      "summary": "arXiv:2612.49162v1 Announce Type: new Abstract: PROTEUS (https://proteus-framework.org) is an open-source framework that simulates the coupled evolution of the interiors and atmospheres of rocky planets and sub-Neptunes through deep time. A simulation begins in the magma ocean ep…",
+      "published_at": "2027-01-01T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.49162",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -18,10 +18,10 @@
       }
     },
     {
-      "title": "Self-Supervised Contrastive Learning of DESI Quasar Spectra",
-      "summary": "arXiv:2612.47212v1 Announce Type: new Abstract: Surveys now produce millions of quasar spectra, but most machine-learning tools for them are trained for one task on many labels. We present the REstframe SPECtral Transformer (RESPECT), an encoder trained with a contrastive objecti…",
-      "published_at": "2026-12-31T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.47212",
+      "title": "Model-Independent Approaches to Gamma-Ray Burst Cosmology: Progress and Prospects",
+      "summary": "arXiv:2612.49178v1 Announce Type: new Abstract: Gamma-ray bursts (GRBs) probe the early universe, with a photometric redshift estimate of $z\\simeq9.4$ for GRB 090429B and a spectroscopic measurement of $z\\simeq8.2$ for GRB 090423. However, GRBs are not natural standard candles, a…",
+      "published_at": "2027-01-01T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.49178",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -33,10 +33,10 @@
       }
     },
     {
-      "title": "Local Kinematics of the Galactic Disk from Open Clusters in Gaia DR3",
-      "summary": "arXiv:2612.47223v1 Announce Type: new Abstract: We investigate the kinematic structure of the Galactic disk in the solar neighbourhood using Gaia Data Release 3 (Gaia DR3) observations of 422 open clusters (OCs) initially selected within 1.1 kpc. Cluster membership was determined…",
-      "published_at": "2026-12-31T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.47223",
+      "title": "Millisecond-scale structures in stellar winds of massive stars probed by fast radio bursts",
+      "summary": "arXiv:2612.49189v1 Announce Type: new Abstract: Mass loss through powerful stellar winds is a key process regulating the structure and evolution of massive stars and their interaction with the ambient environment. Diagnostics of stellar mass-loss rates are strongly affected by wi…",
+      "published_at": "2027-01-01T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.49189",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -48,10 +48,10 @@
       }
     },
     {
-      "title": "The dominance of products of stellar mergers among core-helium-burning massive stars",
-      "summary": "arXiv:2612.47229v1 Announce Type: new Abstract: Massive stars ($\\gtrsim 8 M_\\odot$) drive the evolution of star-forming galaxies. Across different metallicities, $\\sim$70% of them are born with a binary companion that is close enough to induce mass transfer. In about half of thes…",
-      "published_at": "2026-12-31T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.47229",
+      "title": "Spectral Siren Cosmology with a Redshift Evolving Black Hole Mass Distribution",
+      "summary": "arXiv:2612.49192v1 Announce Type: new Abstract: Spectral-siren cosmology with gravitational waves relies on features of the binary black hole mass spectrum to constrain the expansion history of the Universe. We investigate how theoretical uncertainty in the mass-spectrum shape af…",
+      "published_at": "2027-01-01T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.49192",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -63,10 +63,10 @@
       }
     },
     {
-      "title": "The long-term impact of large-amplitude initial magnetic fields in binary neutron star mergers",
-      "summary": "arXiv:2612.47263v1 Announce Type: new Abstract: Magnetic fields are central to jet launching in binary neutron star merger remnants. These fields are amplified and reorganised by magnetohydrodynamic turbulence, which remains prohibitively expensive to resolve in long-term numeric…",
-      "published_at": "2026-12-31T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.47263",
+      "title": "Stretched by the cosmic tides: oriented CMB lensing of cosmic voids from BOSS to DESI quasars",
+      "summary": "arXiv:2612.49201v1 Announce Type: new Abstract: We study the anisotropy of the mass distribution around cosmic voids with the CMB lensing convergence maps of Planck PR4 and ACT DR6. The lensing convergence of voids is usually averaged in circular annuli, which removes any anisotr…",
+      "published_at": "2027-01-01T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.49201",
       "tags": [
         "arxiv",
         "astro-ph"
@@ -78,10 +78,10 @@
       }
     },
     {
-      "title": "Effects of Bosonic Dark Matter on the Structural Properties of Quark Stars",
-      "summary": "arXiv:2612.47283v1 Announce Type: new Abstract: In the present work the mass-radius relationships, tidal deformabilities and radial stability analysis of Strange Quark Stars (QS) admixed with strongly self-interacting bosonic Dark Matter (DM) are calculated. The Equation of State…",
-      "published_at": "2026-12-31T05:00:00Z",
-      "url": "https://arxiv.org/abs/2612.47283",
+      "title": "X-ray line coincidence photopumping in astrophysical plasmas: recent work, future prospects and barriers to success",
+      "summary": "arXiv:2612.49217v1 Announce Type: new Abstract: Line coincidence photopumping,when an emission line in one species pumps a transition in another at the same wavelength, has been extensively observed for many decades in astrophysical sources, with the Bowen fluorescence mechanism…",
+      "published_at": "2027-01-01T05:00:00Z",
+      "url": "https://arxiv.org/abs/2612.49217",
       "tags": [
         "arxiv",
         "astro-ph"
